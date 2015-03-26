@@ -25,11 +25,11 @@ Where Switch is one of the following:
     source:Source DirectMusic sgt, rmi, or mid file
 
 Devices:
-  0:Wave (ASUS Xonar DX Audio Device) ({0.0.1.00000000}.{1a4601d7-c964-46fc-bf5a-7b04ecdfe81f})
-  1:Stereo Mix (ASUS Xonar DX Audio Device) ({0.0.1.00000000}.{751467fa-6537-43a8-be1b-34202fe1d6e9})
-  2:Microphone (ASUS Xonar DX Audio Device) ({0.0.1.00000000}.{aff6f490-ffbf-432b-b931-c62d074e5b3e})
-  3:Aux (ASUS Xonar DX Audio Device) ({0.0.1.00000000}.{ce68405a-35e6-4ce9-8ebc-aa4f9e4b9e9d})
-  4:Line In (ASUS Xonar DX Audio Device) ({0.0.1.00000000}.{fb4a0e57-b9ef-4897-aa9d-d1f6f86d8473})
+*   0:Wave (ASUS Xonar DX Audio Device) ({0.0.1.00000000}.{1a4601d7-c964-46fc-bf5a-7b04ecdfe81f})
+*   1:Stereo Mix (ASUS Xonar DX Audio Device) ({0.0.1.00000000}.{751467fa-6537-43a8-be1b-34202fe1d6e9})
+*   2:Microphone (ASUS Xonar DX Audio Device) ({0.0.1.00000000}.{aff6f490-ffbf-432b-b931-c62d074e5b3e})
+*   3:Aux (ASUS Xonar DX Audio Device) ({0.0.1.00000000}.{ce68405a-35e6-4ce9-8ebc-aa4f9e4b9e9d})
+*   4:Line In (ASUS Xonar DX Audio Device) ({0.0.1.00000000}.{fb4a0e57-b9ef-4897-aa9d-d1f6f86d8473})
 
 
 
