@@ -59,6 +59,7 @@ You may also need to modify the DirectX SDK include file dmerror.h, and add #und
 
 When debugging on Windows 8 using Visual Studio, you are likely to encounter an issue where DirectMusic can only be successfully initialized and run once before erroring out.  Exiting and restarting Visual Studio will fix the problem.  This appears to be a DirectMusic-specific issue outside the application’s ability to fix.  For iterative testing, and not debugging, using CTRL+F5 to launch as a separate process from Visual Studio will allow you to test without having to frequently exit and restart the IDE.
 
+# Future Work
 Although this is a simple utility, there are a number of areas for potential future work for those who want, need, or desire to take it up, including:
 
 * improved error handling
