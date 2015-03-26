@@ -9,7 +9,7 @@ Please keep in mind that while this utility can play and capture a significant n
 
 In testing, 1248 of 1255 SGT format files were successfully converted to uncompressed WAV files.  The issues with the remaining files could not be fully investigated at the time as the DirectMusic Producer application which is used for editing SGT files does not run under Windows 8.
 
-
+# Running
 Running sgt2wav.exe without any command-line arguments displays a list of the command-line options, and a list of installed audio devices (or endpoints).
 
 The following is the help information displayed when sgt2wav.exe is run on the workstation it was developed on.  The list of audio devices on your computer will be different as you undoubtedly have a different audio device installed.
@@ -44,7 +44,7 @@ As the capture is performed in real-time, a one minute audio clip will take one 
 
 The primary reasons that files are stored as uncompressed 44 KHz, 32 bit WAV files are 1) ease of implementation, 2) maximum flexibility for use of the files, and 3) wide availability of other utilities to handle them and/ or compress them in a format of your choice.  For example, once we had captured our files to WAV, we used LameXP to convert them to MP3 format.
 
-
+# Building
 Written in C++, sgt2wav.exe is setup and configured using Microsoft Visual Studio 2013.  However, due to the small number of fairly simple files, it could easily be ported (or upgraded) to another IDE.
 
 sgt2wav.exe was based originally on the DirectMusic PlayAudio sample from the Microsoft DirectX SDK, and the Windows Core Audio CaptureSharedTimerDriven sample from the Microsoft Windows SDK for Windows 7 and .NET Framework 3.5 SP1.
